@@ -1,6 +1,8 @@
 [Deutsche Version des README](README.de.md)
 # Symcon MCP Server 🏠
 
+## **Archived. Symcon now has its own MCP Server**
+
 Connects AI assistants to [IP-Symcon](https://www.symcon.de) via the Model Context Protocol (MCP).
 
 [![CI](https://github.com/tommi2day/symcon-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/tommi2day/symcon-mcp-server/actions/workflows/ci.yml)
