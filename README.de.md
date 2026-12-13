@@ -1,5 +1,7 @@
 # Symcon MCP Server 🏠
 
+## **Archived. Symcon stellt jetzt selbst einen MCP Server bereit**
+
 Verbindet KI-Assistenten mit [IP-Symcon](https://www.symcon.de) über das Model Context Protocol (MCP).
 
 [![CI](https://github.com/tommi2day/symcon-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/tommi2day/symcon-mcp-server/actions/workflows/ci.yml)
